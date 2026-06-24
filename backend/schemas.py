@@ -1,0 +1,36 @@
+from pydantic import BaseModel
+
+class ApartmentPredictRequest(BaseModel):
+    district: str
+    microdistrict: str
+    renovation: str
+    rooms: str
+    heating: str
+    is_furnished: str
+    view_from_windows: str
+    balcony: str
+    bathroom: str
+    floor_type: str
+    housing_type: str
+    total_area: float
+    calculated_kitchen_area: float
+    calculated_living_area: float
+    kitchen_share_val: float
+    living_share_val: float
+    ceil_height: float
+    house_age: float
+    floor: float
+    total_floors: float
+    dist_center: float
+    dist_train_station: float
+    dist_airport: float
+    dist_park: float
+    dist_school_geo: float
+    dist_kinder: float
+    dist_child_clinic: float
+    dist_additional_edu: float
+    dist_adult_clinic: float
+    sub_kinder: float
+    sub_parks: float
+    sub_schools: float
+    sub_med: float

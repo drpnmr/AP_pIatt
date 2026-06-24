@@ -1,0 +1,15 @@
+streamlit==1.57.0
+pandas
+numpy
+joblib
+shap
+matplotlib
+openpyxl
+plotly
+catboost
+fastapi
+uvicorn
+requests
+sqlalchemy
+python-dotenv
+psycopg2-binary
